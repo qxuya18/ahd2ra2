@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="estilos.css" />
+    <title>Pagina Web.</title>
+  </head>
+  <body style="background-color: hsla(0, 1%, 26%, 0.673);">
+    <!-- BARRA DE NAVEGACION-->
+    <nav class="navbar navbar-expand-lg bg-success navbar-dark fixed-top">
+      <div class="container-fluid">
+        <!-- Marca o título -->
+        <a class="navbar-brand" href="#">Mi Sitio</a>
+
+        <!-- Botón hamburguesa -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Contenedor colapsable -->
+        <div
+          class="collapse navbar-collapse justify-content-center"
+          id="navbarSupportedContent"
+        >
+          <ul class="navbar-nav mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" href="#servicios">Servicios</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="#nosotros">Nosotros</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="#galeria">Galería</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="#contacto">Contacto</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- SECCION DEL HERO-->
+    <section
+      id="nosotros"
+      class="hero bg-primary text-light d-flex align-items-center vh-100 position-relative"
+    >
+      <div class="container text-center">
+        <span class="fs-1 badge bg-secondary">Bienvenido</span>
+        <h1 class="display-3 text-light">Solcuiones para tu negocio.</h1>
+        <p class="fs-3">
+          Creamos soluciones digitales que conectan con nuestros clientes.
+        </p>
+      </div>
+    </section>
+    <!-- SECCION DE SERVICIOS -->
+    <section class="cards-container my-5" id="servicios">
+      <h2 class="text-center mb-4 display-6">Nuestros Servicios.</h2>
+      <div class="row justify-content-center flex-wrap">
+        <article class="col-md-4 mb-4 d-flex justify-content-center">
+          <div class="card card-body m-2 text-bg-success" style="width: 18rem">
+            <h3 class="card-title text-center">Diseño Web</h3>
+            <p>Intefaces modernas y atractivas, responsivas y adapatativas.</p>
+          </div>
+        </article>
+        <article class="col-md-4 mb-4 d-flex justify-content-center">
+          <div class="card card-body m-2 text-bg-success" style="width: 18rem">
+            <h3 class="card-title text-center">Diseño Rápido</h3>
+            <p>Proyectos entregados a tiempo con tecnologia.</p>
+          </div>
+        </article>
+        <article class="col-md-4 mb-4 d-flex justify-content-center">
+          <div class="card card-body m-2 text-bg-success border border-secondary" style="width: 18rem">
+            <h3 class="card-title text-center">Diseño Responsivo</h3>
+            <p>Diseño que se adapta a cualquier dispositivo inteligente.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+    <!-- SECCION DE PRECIOS -->
+    <section
+      class="vh-100 d-flex flex-column justify-content-center"
+      style="
+        background:
+          linear-gradient(to top, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.2)),
+          url(imagenes/gym.webp) no-repeat center bottom;
+        background-size: cover;
+      "
+    >
+      <h2 class="text-center mb-4 display-5 text-white">
+        Precios al alcance, Pregunta por planes personalizados.
+      </h2>
+
+      <div class="table-responsive container">
+        <table
+          class="table table-striped table-bordered table-hover text-center align-middle table-dark"
+        >
+          <thead>
+            <tr>
+              <th>Plan</th>
+              <th>Páginas</th>
+              <th>Soporte</th>
+              <th>Precio</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Básico</td>
+              <td>3</td>
+              <td>Email</td>
+              <td>Q1,500</td>
+            </tr>
+            <tr>
+              <td>Profesional</td>
+              <td>8</td>
+              <td>Chat</td>
+              <td>Q3,500</td>
+            </tr>
+            <tr>
+              <td>Empresarial</td>
+              <td>Ilimitadas</td>
+              <td>24/7</td>
+              <td>Q7,000</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <!-- 5. VIDEO -->
+    <section id="galeria" class="container my-5">
+      <h2 class="text-center bm-4">Conoce nuestro trabajo</h2>
+      <div class="ratio ratio-16x9 controls">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/TKddsSrAO2Q?si=w1wXZmOETbQUEegY" 
+        title="YouTube video player" 
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+        referrerpolicy="strict-origin-when-cross-origin" 
+        allowfullscreen></iframe>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+   <section id="contacto" class="container my-5">
+  <h2 class="text-center mb-4">Escríbenos</h2>
+  <form class="p-4 bg-light rounded shadow">
+    <!-- Nombre -->
+    <div class="mb-3">
+      <label for="nombre" class="form-label">Nombre completo</label>
+      <input type="text" id="nombre" class="form-control" placeholder="Tu nombre" required>
+    </div>
+    <!-- Email -->
+    <div class="mb-3">
+      <label for="email" class="form-label">Correo electrónico</label>
+      <input type="email" id="email" class="form-control" placeholder="correo@ejemplo.com" required>
+    </div>
+    <!-- Servicio -->
+    <div class="mb-3">
+      <label for="servicio" class="form-label">Servicio de interés</label>
+      <select id="servicio" class="form-select">
+        <option>Diseño Web</option>
+        <option>Desarrollo</option>
+        <option>Consultoría</option>
+      </select>
+    </div>
+    <!-- Mensaje -->
+    <div class="mb-3">
+      <label for="mensaje" class="form-label">Mensaje</label>
+      <textarea id="mensaje" class="form-control" rows="4" placeholder="Cuéntanos sobre tu proyecto..."></textarea>
+    </div>
+    <!-- Botón -->
+    <div class="text-center">
+      <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+    </div>
+  </form>
+</section>
+    <!--Seccion de imagenes-->
+    <section class="logo-slider">
+      <div class="slider-track">
+        <img src="imagenes/css.png" alt="CSS" />
+        <img src="imagenes/forti.webp" alt="Fortinet" />
+        <img src="imagenes/mware.png" alt="Vmware" />
+        <img src="imagenes/html.png" alt="Html" />
+        <img src="imagenes/eset.webp" alt="Eset" />
+        <img src="imagenes/linux.webp" alt="Linux" />
+        <img src="imagenes/veeam.webp" alt="Veeam" />
+        <!-- duplicamos para efecto infinito -->
+        <img src="imagenes/css.png" alt="CSS" />
+        <img src="imagenes/forti.webp" alt="Fortinet" />
+        <img src="imagenes/mware.png" alt="Vmware" />
+        <img src="imagenes/html.png" alt="Html" />
+        <img src="imagenes/eset.webp" alt="Eset" />
+        <img src="imagenes/linux.webp" alt="Linux" />
+        <img src="imagenes/veeam.webp" alt="Veeam" />
+      </div>
+    </section>
+    <!-- FOOTER -->
+    <footer class="card-footer text-bg-dark text-center py-4 my-4">
+      <div class="container">
+        <p>
+          Mi Sitio Web &copy; 2024. Todos los derechos reservados. |
+            Política de Privacidad
+        </p>
+      </div>
+    </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

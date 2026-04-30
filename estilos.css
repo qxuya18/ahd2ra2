@@ -1,0 +1,39 @@
+.hero{
+    background-image: url("imagenes/mc.webp");
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0,0,0,0.5); 
+}
+
+/*diseño de cinta infinita */
+.logo-slider {
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+  background: #f1f2f3; 
+}
+
+.slider-track {
+  display: flex;
+  width: calc(200%); 
+  animation: scroll 20s linear infinite;
+}
+
+.slider-track img {
+  height: 80px; 
+  margin: 0 20px;
+  object-fit: contain;
+}
+
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
